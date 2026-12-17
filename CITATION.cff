@@ -16,7 +16,12 @@ authors:
     affiliation: "Department of Computer Science, LSU New Orleans, New Orleans, LA, USA"
   - family-names: Shezan
     given-names: Sk. A.
+    orcid: "https://orcid.org/0000-0003-3636-8977"
     affiliation: "Department of Electrical Engineering, PFCRE, Northern Border University, Arar, Saudi Arabia"
+  - family-names: Biswas
+    given-names: Tarun Kumar
+    orcid: "https://orcid.org/0009-0003-6574-4836"
+    affiliation: "School of Systems and Computing, University of New South Wales, Canberra, ACT, Australia"
   - family-names: Shafiullah
     given-names: GM
     affiliation: "School of Engineering and Energy, Murdoch University, Perth, WA, Australia"
