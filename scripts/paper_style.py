@@ -121,6 +121,25 @@ def panel_title(ax, i: int, text: str) -> None:
     ax.set_title(f"({'abcdefghij'[i]}) {text}")
 
 
+def plain_log_ticks(ax, which: str = "y") -> None:
+    """Log axis whose tick labels are plain numbers (0.01, 0.1, 1, 10, 1,000) instead of powers
+    of ten. A power of ten prints its exponent at 70 % size, so plain numbers keep every tick
+    label in the one font size of the figure. Minor ticks stay unlabeled."""
+    from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter
+
+    def fmt(v, _pos):
+        if v <= 0:
+            return ""
+        if v >= 1:
+            return f"{v:,.0f}"
+        return f"{v:.10f}".rstrip("0").rstrip(".")
+
+    for a in ([ax.xaxis] if which == "x" else [ax.yaxis] if which == "y" else [ax.xaxis, ax.yaxis]):
+        a.set_major_locator(LogLocator(base=10))
+        a.set_major_formatter(FuncFormatter(fmt))
+        a.set_minor_formatter(NullFormatter())
+
+
 def reference_line(ax, y: float, label: str | None = None) -> None:
     """Gray dashed reference (nominal level, baseline value)."""
     ax.axhline(y, color=GRAY, lw=1.6, ls=(0, (4, 2.5)), label=label, zorder=3)

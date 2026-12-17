@@ -36,7 +36,7 @@ def saving(P, s=SAVE):
 if __name__ == "__main__":
     P = np.logspace(-1, 2, 200)
     ps.apply()
-    fig, axes = plt.subplots(1, 2, figsize=(8.10, 2.85))
+    fig, axes = plt.subplots(1, 2, figsize=(7.90, 2.85))
     ps.panel_title(axes[0], 0, "Annual energy")
     ps.panel_title(axes[1], 1, "Payback time")
     h_save, = axes[0].loglog(P, saving(P), color="black", lw=1.3, label="Operational saving")
@@ -59,6 +59,7 @@ if __name__ == "__main__":
     axes[0].set_xlabel("IT load (MW)"); axes[1].set_xlabel("IT load (MW)")
     axes[0].set_ylabel("Energy (MWh/yr)"); axes[1].set_ylabel("Payback time (days)")
     axes[0].set_ylim(1, 1e4); axes[1].set_ylim(1e-3, 1e5)
+    for a in axes: ps.plain_log_ticks(a, "both")      # plain numbers, no smaller exponents
     for a in axes: a.grid(True, which="major", axis="y")
     # one legend below: reference line first, then the saving, then the stacks
     hs = [h_life, h_save] + h_stack

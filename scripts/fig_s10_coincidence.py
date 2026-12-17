@@ -23,6 +23,7 @@ a, b = axes
 ps.grouped_bars(a, cats, {"Observed": obs, "Expected under independence": exp})
 a.set_yscale("log")
 a.set_ylim(0.005, 50)
+ps.plain_log_ticks(a)
 a.set_ylabel("Hours per 1,000 summer hours")
 ps.panel_title(a, 0, "Joint frequency")
 
@@ -34,6 +35,7 @@ b.bar(x - w / 2, np.where(ob > 0, ob, np.nan), w, color=ps.RED, hatch=ps.HATCHES
 b.bar(x + w / 2, np.where(ex > 0, ex, np.nan), w, color=ps.BLUE, hatch=ps.HATCHES[1], hatchcolor=ps.shade(ps.BLUE), linewidth=0)
 b.set_yscale("log")
 b.set_ylim(0.005, 50)
+ps.plain_log_ticks(b)
 b.set_xlim(11.5, 21.5)
 b.set_xticks(np.arange(12, 22, 2))
 b.set_xlabel("Hour of day (NEM time)")

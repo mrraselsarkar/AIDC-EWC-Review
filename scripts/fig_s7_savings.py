@@ -63,11 +63,15 @@ def trim(stem, margin_pt=2.0):
 fig = plt.figure(figsize=(W, 4.0))
 ax = fig.add_subplot(projection="3d")
 ax.set_proj_type("ortho")
+# Every edge of the 3D box in black, like the full frame of the 2D figures (user request,
+# 2026-12-17: the left edge was missing).
 for a in (ax.xaxis, ax.yaxis):
     a.pane.set_facecolor((1, 1, 1, 0))
-    a.pane.set_edgecolor("#bbbbbb")
+    a.pane.set_edgecolor("black")
+    a.pane.set_linewidth(0.8)
 ax.zaxis.pane.set_facecolor((0.965, 0.965, 0.965, 1))
-ax.zaxis.pane.set_edgecolor("#bbbbbb")
+ax.zaxis.pane.set_edgecolor("black")
+ax.zaxis.pane.set_linewidth(0.8)
 ax.tick_params(axis="both", pad=1)
 
 dx, dy = 0.5, 0.42
@@ -95,6 +99,15 @@ ax.set_xlim(-0.6, 2.6)
 ax.set_ylim(-0.6, 2.6)
 ax.set_box_aspect((3.2, 2.4, 1.6))
 ax.view_init(elev=22, azim=-58)
+# matplotlib leaves out the front-left vertical edge of the box, so the frame is drawn here: that
+# edge, the top edges of the two back walls and the back corner, in black like the axis lines.
+X0, X1, Y0, Y1, ZT = -0.6, 2.6, -0.6, 2.6, 75
+for xs, ys, zs in (([X0, X0], [Y0, Y0], [0, ZT]),
+                   ([X0, X0], [Y0, Y1], [ZT, ZT]),
+                   ([X0, X1], [Y1, Y1], [ZT, ZT]),
+                   ([X0, X0], [Y1, Y1], [44, ZT])):    # back corner above the bars; below 44 % the bars
+    # and the 48 % label cover it, and a full line would be painted over them
+    ax.plot(xs, ys, zs, color="black", lw=0.8, zorder=30)
 
 h = [Patch(facecolor=c, edgecolor="none", label=lab.replace("\n", " ")) for _, lab, c in EV]
 fig.legend(handles=h, loc="lower center", bbox_to_anchor=(0.5, 0.02), ncol=3, frameon=False,
