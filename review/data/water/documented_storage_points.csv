@@ -1,0 +1,13 @@
+date,storage_pct,date_precision,source_url,quote
+2016-06-30,98,exact,https://www.bom.gov.au/water/nwa/2017/sydney/supportinginformation/statementdetails.shtml,"Storage volumes decreased from 98% full at 30 June 2016 to 94% full (2,687,524 ML) at 30 June 2017."
+2017-02-28,86,month-end,https://www.bom.gov.au/water/nwa/2017/sydney/supportinginformation/statementdetails.shtml,"At the end of February 2017, storage volumes had decreased to 86% full"
+2017-06-30,94,exact,https://www.bom.gov.au/water/nwa/2017/sydney/supportinginformation/statementdetails.shtml,"decreased from 98% full at 30 June 2016 to 94% full (2,687,524 ML) at 30 June 2017."
+2018-06-30,71,exact,https://www.bom.gov.au/water/nwa/2018/sydney/supportinginformation/statementdetails.shtml,"Storage volumes decreased from 94% full at 30 June 2017 to 71% (2,042,243 ML) at 30 June 2018"
+2019-01-15,60,within January 2019 (mid-month assumed),https://www.bom.gov.au/water/nwa/2020/sydney/supportinginformation/statementdetails.shtml,"The desalination plant commenced operation in January 2019 when WaterNSW's total operating storage capacity dropped below 60%"
+2019-05-28,53.5,Tuesday before 1 June 2019 (day inferred),https://www.sbs.com.au/news/sydney-water-restrictions-in-effect-from-1-june-as-drought-grips-nsw,"Dam levels in greater Sydney were sitting at 53.5 per cent on Tuesday."
+2019-06-30,52,exact,https://www.bom.gov.au/water/nwa/2019/sydney/supportinginformation/statementdetails.shtml,"Storage volumes decreased from 71% full at 30 June 2018 to 52% full at 30 June 2019"
+2019-11-22,46.1,article date,https://www.sbs.com.au/news/article/water-restrictions-have-been-fast-tracked-in-nsw-what-that-means-for-your-lawn-shower/85yoxfzti,"greater Sydney dam levels are at 46.1 per cent"
+2020-02-08,43,early February 2020 (8 Feb assumed from start of rise),https://www.bom.gov.au/water/nwa/2020/sydney/supportinginformation/statementdetails.shtml,"In early February 2020 storage levels had dropped to 43% full, the lowest in more than 10 years."
+2020-06-30,79,exact,https://www.bom.gov.au/water/nwa/2020/sydney/supportinginformation/statementdetails.shtml,"Storage volumes increased from 52% full at 30 June 2019 to 79% full at 30 June 2020"
+2021-06-30,97,exact,https://www.bom.gov.au/water/nwa/2021/sydney/supportinginformation/statementdetails.shtml,"Storage volumes increased from 79% full at 30 June 2020 to 97% full at 30 June 2021."
+2022-06-30,97,exact,https://www.bom.gov.au/water/nwa/2022/sydney/supportinginformation/statementdetails.shtml,"Storage volume did not change from the previous year (97% full at 30 June 2021 and 2022)."

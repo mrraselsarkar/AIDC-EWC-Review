@@ -1,0 +1,19 @@
+{"id": "P1674", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "hybrid electric vehicle energy management"}
+{"id": "P3100", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P0944", "decision": "include", "reason": null, "kind": "review", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": null, "note": ""}
+{"id": "P0194", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "smart city digital twin framework"}
+{"id": "P1420", "decision": "include", "reason": null, "kind": "primary", "family": "mpc_twin", "energy": true, "water": false, "carbon": true, "extremes": false, "validation": "none", "note": ""}
+{"id": "P3084", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P2662", "decision": "include", "reason": null, "kind": "primary", "family": "footprint", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P2257", "decision": "include", "reason": null, "kind": "primary", "family": "mpc_twin", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P0214", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "water monitoring cybersecurity concept"}
+{"id": "P1970", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P0333", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": true, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P1052", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "IoT edge-cloud task offloading"}
+{"id": "P2635", "decision": "include", "reason": null, "kind": "primary", "family": "mpc_twin", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P0328", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P0217", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "software-defined network load balancing"}
+{"id": "P2231", "decision": "include", "reason": null, "kind": "review", "family": "footprint", "energy": true, "water": true, "carbon": true, "extremes": true, "validation": null, "note": ""}
+{"id": "P0127", "decision": "include", "reason": null, "kind": "review", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": null, "note": ""}
+{"id": "P2588", "decision": "include", "reason": null, "kind": "primary", "family": "mpc_twin", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P1339", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "field", "note": ""}

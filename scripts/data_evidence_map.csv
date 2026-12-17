@@ -1,0 +1,76 @@
+﻿stage,family,column,grade,evidence,source_file
+Forecasting,Weather FMs,Energy,E2,Table s5-forecast: dry-bulb/wet-bulb row (cooling mode) and solar and wind rows graded E2; GraphCast and Aurora benchmarks,sections/05_forecasting.tex
+Forecasting,Weather FMs,Water,,Indirect link only (Table s5-forecast: dry-bulb and wet-bulb temperature row lists evaporative water as data-center use (E2); Aurora wet-bulb skill n.r. in Table s5-models); counted as no direct evidence,sections/05_forecasting.tex
+Forecasting,Weather FMs,Carbon,,No carbon target reported for weather FMs,sections/05_forecasting.tex
+Forecasting,Weather FMs,Climate extremes,E2,olivetti2024data; charltonperez2024ai (peak winds underestimated in a storm); bonavita2024limitations; Prithvi WxC extremes tasks (Table s5-models),sections/05_forecasting.tex
+Forecasting,Weather FMs,AI overhead charged,,Closing paragraph: no study charges forecasting overhead,sections/05_forecasting.tex
+Forecasting,Time-series FMs,Energy,E2,zater2026empirical (solar wind load Texas); Table s5-forecast plant output and grid load rows (E2),sections/05_forecasting.tex
+Forecasting,Time-series FMs,Water,,No water target for time-series FMs,sections/05_forecasting.tex
+Forecasting,Time-series FMs,Carbon,,Indirect link only (Table s5-forecast: plant output row lists hourly CFE matching as data-center use with TimesFM Chronos-Bolt Moirai (E2)); counted as no direct evidence,sections/05_forecasting.tex
+Forecasting,Time-series FMs,Climate extremes,,No extreme-event evaluation of time-series FMs reported,sections/05_forecasting.tex
+Forecasting,Time-series FMs,AI overhead charged,,Closing paragraph: no study charges forecasting overhead,sections/05_forecasting.tex
+Forecasting,Carbon intensity,Energy,,Not reported,sections/05_forecasting.tex
+Forecasting,Carbon intensity,Water,,Not reported,sections/05_forecasting.tex
+Forecasting,Carbon intensity,Carbon,E2,maji2022carboncast; maji2023multiday (MAPE 3.42-19.95 percent); Table s5-forecast grid carbon intensity row (E2),sections/05_forecasting.tex
+Forecasting,Carbon intensity,Climate extremes,,Not reported,sections/05_forecasting.tex
+Forecasting,Carbon intensity,AI overhead charged,,Not reported,sections/05_forecasting.tex
+Forecasting,Water availability,Energy,,Not reported,sections/05_forecasting.tex
+Forecasting,Water availability,Water,E3,nearing2024global; Table s5-forecast water availability row (E3); no study predicts restrictions at data-center sites,sections/05_forecasting.tex
+Forecasting,Water availability,Carbon,,Not reported,sections/05_forecasting.tex
+Forecasting,Water availability,Climate extremes,E3,nearing2024global forecast extreme river flows in ungauged basins; family graded E3,sections/05_forecasting.tex
+Forecasting,Water availability,AI overhead charged,,Not reported,sections/05_forecasting.tex
+Scenario generation,Copulas and storylines,Energy,E2,pinson2009from (wind power scenarios); Table s6-methods Gaussian copula row (E2),sections/06_scenarios.tex
+Scenario generation,Copulas and storylines,Water,,Not reported,sections/06_scenarios.tex
+Scenario generation,Copulas and storylines,Carbon,,Not reported,sections/06_scenarios.tex
+Scenario generation,Copulas and storylines,Climate extremes,E3,shepherd2018storylines; Table s6-methods analogues and storylines row (E3): plausible events but few joint extremes,sections/06_scenarios.tex
+Scenario generation,Copulas and storylines,AI overhead charged,,No study reports the energy per scenario set,sections/06_scenarios.tex
+Scenario generation,GANs and flows,Energy,E2,chen2018model (wind and solar); dumas2022deep (energy forecasts); Table s6-methods (E2),sections/06_scenarios.tex
+Scenario generation,GANs and flows,Water,,Not reported,sections/06_scenarios.tex
+Scenario generation,GANs and flows,Carbon,,Not reported,sections/06_scenarios.tex
+Scenario generation,GANs and flows,Climate extremes,,Table s6-methods: mode collapse can hide rare events; flows untested in the tail,sections/06_scenarios.tex
+Scenario generation,GANs and flows,AI overhead charged,,No study reports the energy per scenario set,sections/06_scenarios.tex
+Scenario generation,Diffusion models,Energy,E2,capel2023denoising; dong2024short (wind power); price2025probabilistic (wind power); Table s6-methods (E2),sections/06_scenarios.tex
+Scenario generation,Diffusion models,Water,,yang2023diffusion and lee2023maat reported no energy water or carbon outcome,sections/06_scenarios.tex
+Scenario generation,Diffusion models,Carbon,,yang2023diffusion and lee2023maat reported no energy water or carbon outcome,sections/06_scenarios.tex
+Scenario generation,Diffusion models,Climate extremes,E2,price2025probabilistic (GenCast predicted extreme weather better than operational ensemble); Table s6-methods diffusion ensemble row (E2),sections/06_scenarios.tex
+Scenario generation,Diffusion models,AI overhead charged,,Section text: no study reports the energy per scenario set,sections/06_scenarios.tex
+Scenario generation,Twins and world models,Energy,E2,brewer2024digital (ExaDigiT cooling and power response); Table s6-methods (E2),sections/06_scenarios.tex
+Scenario generation,Twins and world models,Water,,Not reported,sections/06_scenarios.tex
+Scenario generation,Twins and world models,Carbon,,Not reported,sections/06_scenarios.tex
+Scenario generation,Twins and world models,Climate extremes,,hafner2025mastering not applied to climate extremes; no study drives a twin with generated compound-event ensembles,sections/06_scenarios.tex
+Scenario generation,Twins and world models,AI overhead charged,,Not reported,sections/06_scenarios.tex
+Decision and control,Cooling control,Energy,E1,evans2016deepmind; lazic2018data; zhan2025data (Table s7-control: E checkmark and E1),sections/07_control.tex
+Decision and control,Cooling control,Water,,Table s7-control: W column is a dash for all cooling studies,sections/07_control.tex
+Decision and control,Cooling control,Carbon,,Table s7-control: G column is a dash for all cooling studies,sections/07_control.tex
+Decision and control,Cooling control,Climate extremes,,Closing paragraph: no study controls under extremes,sections/07_control.tex
+Decision and control,Cooling control,AI overhead charged,,Table s7-control overhead column Not reported or qualitative; closing paragraph: no study reports controller footprint,sections/07_control.tex
+Decision and control,Carbon-aware scheduling,Energy,,Indirect link only (radovanovic2023carbon: partial (circle) energy in Table s7-control (E1)); counted as no direct evidence,sections/07_control.tex
+Decision and control,Carbon-aware scheduling,Water,,Table s7-control: W column is a dash for radovanovic2023carbon and hanafy2023carbonscaler,sections/07_control.tex
+Decision and control,Carbon-aware scheduling,Carbon,E1,radovanovic2023carbon (fleet deployment; Table s7-control G checkmark E1; Table s4-methods temporal shifting E1),sections/07_control.tex
+Decision and control,Carbon-aware scheduling,Climate extremes,,Not reported,sections/07_control.tex
+Decision and control,Carbon-aware scheduling,AI overhead charged,,hanafy2023carbonscaler: scheduler overhead excluded from the 51 percent saving; Table s7-control overhead qualitative,sections/07_control.tex
+Decision and control,Multi-objective control,Energy,E2,sarkar2024carbon DC-CFR (Table s7-control E checkmark E2),sections/07_control.tex
+Decision and control,Multi-objective control,Water,E2,jiang2025waterwise (Table s7-control W checkmark E2),sections/07_control.tex
+Decision and control,Multi-objective control,Carbon,E2,sarkar2024carbon 14.5 percent carbon; jiang2025waterwise (Table s7-control G checkmark E2),sections/07_control.tex
+Decision and control,Multi-objective control,Climate extremes,,Closing paragraph: no study controls water carbon and degradation jointly under extremes,sections/07_control.tex
+Decision and control,Multi-objective control,AI overhead charged,,Table s7-control overhead column lists MARL training or Light only,sections/07_control.tex
+Decision and control,LLM agents,Energy,E2,sawada2025office up to 47.9 percent energy in an office (Table s7-control E2),sections/07_control.tex
+Decision and control,LLM agents,Water,,Not reported,sections/07_control.tex
+Decision and control,LLM agents,Carbon,,Not reported,sections/07_control.tex
+Decision and control,LLM agents,Climate extremes,,Not reported,sections/07_control.tex
+Decision and control,LLM agents,AI overhead charged,,Each agent call adds inference energy but no study charged it,sections/07_control.tex
+Verification and adaptation,Safety filters,Energy,E2,wang2022toward Safari 22.7-26.6 percent total power in simulated halls (Table s7-control E2),sections/07_control.tex
+Verification and adaptation,Safety filters,Water,,Not reported,sections/08_adaptation.tex
+Verification and adaptation,Safety filters,Carbon,,Not reported,sections/08_adaptation.tex
+Verification and adaptation,Safety filters,Climate extremes,,Not reported,sections/08_adaptation.tex
+Verification and adaptation,Safety filters,AI overhead charged,,Not reported,sections/08_adaptation.tex
+Verification and adaptation,Twin evaluation,Energy,E1,zhang2026dual DCVerse up to 4.09 percent energy savings in a real cooling system (Table s8-safety E1),sections/08_adaptation.tex
+Verification and adaptation,Twin evaluation,Water,,Not reported,sections/08_adaptation.tex
+Verification and adaptation,Twin evaluation,Carbon,,Not reported,sections/08_adaptation.tex
+Verification and adaptation,Twin evaluation,Climate extremes,,brewer2024digital replayed telemetry; no extreme or compound-event test reported,sections/08_adaptation.tex
+Verification and adaptation,Twin evaluation,AI overhead charged,,Table s7-control: twin upkeep noted but not charged against savings,sections/07_control.tex
+Verification and adaptation,Transfer and continual learning,Energy,E2,xu2020one; hou2024multi building HVAC control (Table s8-safety E2); kirkpatrick2017overcoming has no energy test (E3),sections/08_adaptation.tex
+Verification and adaptation,Transfer and continual learning,Water,,Not reported,sections/08_adaptation.tex
+Verification and adaptation,Transfer and continual learning,Carbon,,Not reported,sections/08_adaptation.tex
+Verification and adaptation,Transfer and continual learning,Climate extremes,,Seasonal drift untested; no study tests continual learning for data-center controllers,sections/08_adaptation.tex
+Verification and adaptation,Transfer and continual learning,AI overhead charged,,Not reported,sections/08_adaptation.tex

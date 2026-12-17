@@ -1,0 +1,15 @@
+key,label,saved_quantity,low,high,grade,setting,source_file,source_text
+evans2016deepmind,Evans 2016,cooling energy,40,40,E1,Field (company report; not peer reviewed),sections/07_control.tex,cut cooling energy at Google data centers by 40~\%
+lazic2018data,Lazic 2018,cooling energy,9,9,E1,Field,sections/07_control.tex,estimating potential savings of about 9~\% of server-floor cooling cost
+zhan2025data,Zhan 2025,cooling energy,14,21,E1,Field,sections/07_control.tex,14--21~\% cooling-energy savings without constraint violations
+zhang2026dual,Zhang 2026a,cooling energy,4.09,4.09,E1,Field,sections/08_adaptation.tex,reported up to 4.09~\% energy savings without SLA violations in a real cooling system
+li2020transforming,Li 2020,cooling energy,11,11,E2,Simulation,sections/07_control.tex,reduced cooling cost by up to 11~\% against a manually configured controller
+mahbod2022energy,Mahbod 2022,cooling energy,3,5.5,E2,Simulation,sections/07_control.tex,found additional savings of 3~\% and 5.5~\% in an already efficient facility
+wang2022toward,Wang 2022,cooling energy,22.7,26.6,E2,Simulation,sections/07_control.tex,saved 22.7--26.6~\% of total power in simulated halls
+luo2022controlling,Luo 2022,cooling energy,9,13,E2,Adjacent (live buildings),sections/07_control.tex,reached 9~\% and 13~\% in two live buildings
+sawada2025office,Sawada 2025,cooling energy,47.9,47.9,E2,Adjacent (office HVAC),sections/07_control.tex,energy savings of up to 47.9~\%
+sarkar2024carbon,Sarkar 2024,carbon,14.5,14.5,E2,Simulation,sections/07_control.tex,DC-CFR cut carbon by 14.5~\% against an industry-standard controller
+hanafy2023carbonscaler,Hanafy 2023,carbon,51,51,E2,Simulation,sections/07_control.tex,reported 51~\% carbon savings for elastic jobs against carbon-agnostic execution
+souza2023casper,Souza 2023,carbon,70,70,E2,Simulation,sections/07_control.tex,reported up to 70~\% for distributed web services under latency objectives
+zhang2026degradation,Zhang 2026b,battery degradation cost,28,28,E2,Adjacent (industrial microgrid),sections/07_control.tex,cut degradation cost by about 28~\% against MPC
+colangelo2025turning,Colangelo 2025,peak GPU power,25,25,E1,Field,sections/04_renewables.tex,cut the power of a 256-GPU cluster by 25 \% for three hours during grid peaks

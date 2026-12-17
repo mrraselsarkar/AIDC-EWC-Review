@@ -1,0 +1,19 @@
+{"id": "P2277", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P1149", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P2933", "decision": "include", "reason": null, "kind": "primary", "family": "rl", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P2543", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "field", "note": ""}
+{"id": "P0450", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "smart grids in Nigeria"}
+{"id": "P0887", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "fog network task scheduling"}
+{"id": "P2206", "decision": "exclude", "reason": "not_study", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "awareness fact sheet, no study"}
+{"id": "P3244", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "computing continuum orchestration position paper"}
+{"id": "P2345", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "trustworthy machine learning survey"}
+{"id": "P2815", "decision": "include", "reason": null, "kind": "review", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": null, "note": ""}
+{"id": "P2302", "decision": "exclude", "reason": "no_resource", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "satellite expert placement for latency"}
+{"id": "P1441", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "photonic synapse device"}
+{"id": "P0643", "decision": "include", "reason": null, "kind": "review", "family": "footprint", "energy": true, "water": false, "carbon": true, "extremes": false, "validation": null, "note": ""}
+{"id": "P1442", "decision": "include", "reason": null, "kind": "primary", "family": "mpc_twin", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P0112", "decision": "exclude", "reason": "no_ai", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "Whittle index policy, no learned model"}
+{"id": "P0748", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P2746", "decision": "include", "reason": null, "kind": "primary", "family": "rl", "energy": true, "water": true, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P3440", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "field", "note": ""}
+{"id": "P2233", "decision": "include", "reason": null, "kind": "primary", "family": "extremes", "energy": true, "water": true, "carbon": false, "extremes": true, "validation": "experiment", "note": ""}

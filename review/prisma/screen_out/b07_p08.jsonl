@@ -1,0 +1,19 @@
+{"id": "P2410", "decision": "include", "reason": null, "kind": "primary", "family": "footprint", "energy": true, "water": false, "carbon": false, "extremes": true, "validation": "experiment", "note": ""}
+{"id": "P0466", "decision": "exclude", "reason": "no_ai", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "cooling framework without learned model"}
+{"id": "P3043", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "field", "note": ""}
+{"id": "P1797", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "virtual power plants"}
+{"id": "P0755", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "scientific data pipelines"}
+{"id": "P2440", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P1021", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "building temperature control"}
+{"id": "P2003", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "streamflow forecasting"}
+{"id": "P0170", "decision": "exclude", "reason": "no_ai", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "nanofluid coolant material"}
+{"id": "P1716", "decision": "include", "reason": null, "kind": "primary", "family": "rl", "energy": true, "water": false, "carbon": true, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P1281", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "built environment AI review"}
+{"id": "P3143", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P0977", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P3229", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P0994", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P2663", "decision": "include", "reason": null, "kind": "primary", "family": "ml", "energy": true, "water": false, "carbon": false, "extremes": false, "validation": "experiment", "note": ""}
+{"id": "P1320", "decision": "exclude", "reason": "no_ai", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "investment optimization, no AI method"}
+{"id": "P0992", "decision": "exclude", "reason": "not_datacenter", "kind": null, "family": null, "energy": null, "water": null, "carbon": null, "extremes": null, "validation": null, "note": "agrochemical optimization"}
+{"id": "P3284", "decision": "include", "reason": null, "kind": "primary", "family": "footprint", "energy": true, "water": false, "carbon": true, "extremes": false, "validation": "experiment", "note": ""}
